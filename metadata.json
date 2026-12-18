@@ -1,0 +1,8 @@
+{
+  "name": "Global Strategy Lab",
+  "description": "Economic Lab & Strategic Futures Pro: Global Economic Intelligence, Strategic Studies, Peace Simulations & 2050 Foresight Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
